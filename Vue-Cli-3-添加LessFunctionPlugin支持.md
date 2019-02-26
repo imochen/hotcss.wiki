@@ -13,6 +13,7 @@ module.exports = {
         javascriptEnabled: true,
         plugins: [new LessPluginFunctions()]
       });
+
     config.module
       .rule('less')
       .oneOf('vue')
