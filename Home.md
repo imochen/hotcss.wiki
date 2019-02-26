@@ -1,1 +1,1 @@
-- [Vue Cli 3 添加LessFunctionPlugin支持](https://github.com/imochen/hotcss/wiki/Vue-Cli-3-%E6%B7%BB%E5%8A%A0LessFunctionPlugin%E6%94%AF%E6%8C%81)
+- [Vue Cli 3 添加LessPluginFunctions支持](https://github.com/imochen/hotcss/wiki/Vue-Cli-3-%E6%B7%BB%E5%8A%A0LessFunctionPlugin%E6%94%AF%E6%8C%81)
